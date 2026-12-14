@@ -51,5 +51,5 @@ I am a Full stack developer<br>I currently am in my teenage<br>I do have special
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Hansitha-Udata&color=blueviolet" alt="Profile Views">
   <h3>"Building the future, one line of code at a time."</h3>
-  © 2026 Neo Venom | All rights reserved.
+  © 2026 Hansitha Udata | All rights reserved.
 </div>
